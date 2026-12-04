@@ -1,0 +1,135 @@
+{
+  "phone": {
+    "versionCode": 105,
+    "versionName": "1.0.3",
+    "url": "https://raw.githubusercontent.com/aidreamfactory/noktelo-releases/main/android/noktelo-phone-105.apk",
+    "sha256": "f584325d9258e156e87b13bb3d55b6b53490464d5284fd96d10aa00ab55263aa",
+    "size": 28763425,
+    "notes": "- Ana sayfada duyurular: yenilikler, öneriler ve kampanyalar; istemediğin kartı kapatabilirsin\n- Yeni sürüm çıkınca haber verir\n- Gizlilik: kimliğine bağlanmayan anonim kullanım sayıları; reklam ağı ve üçüncü taraf analitik yok\n- Hata düzeltmeleri"
+  },
+  "tv": {
+    "versionCode": 38,
+    "versionName": "1.0.3",
+    "url": "https://raw.githubusercontent.com/aidreamfactory/noktelo-releases/main/android/noktelo-tv-38.apk",
+    "sha256": "b7a1aff56b1c43c9f9ec2bda69eaecd003b0c8c61d425c7ca6871c3978f4f32a",
+    "size": 21534033,
+    "notes": "- Ana sayfada duyurular: yenilikler, öneriler ve kampanyalar; istemediğin kartı kapatabilirsin\n- Yeni sürüm çıkınca haber verir\n- Gizlilik: kimliğine bağlanmayan anonim kullanım sayıları; reklam ağı ve üçüncü taraf analitik yok\n- Hata düzeltmeleri"
+  },
+  "web": {
+    "version": "0.4.0",
+    "build": 829,
+    "files": [
+      {
+        "name": "app.js",
+        "sha256": "fe68d29826f644f71ef1203a7c9b106ea93063be4f3c4cab0c6f1323b8e4c3c8",
+        "size": 2085008
+      },
+      {
+        "name": "browse.css",
+        "sha256": "0266454beaf8baee1a56a9ac191f60c225ca00dc055f0e42e5137dabbdb7c289",
+        "size": 2918
+      },
+      {
+        "name": "detail.css",
+        "sha256": "4cc4f104b9211283de08c0bddfb828434677add38575009f22568fe76791b583",
+        "size": 4426
+      },
+      {
+        "name": "guide.css",
+        "sha256": "b2b1950720d9a3a7ab69326a2a444d99d63b0886c340a9bf207ce72f7c0b5e43",
+        "size": 11964
+      },
+      {
+        "name": "player.css",
+        "sha256": "ff48fc8912a33c9a204629891d3e622b5db0a6b688b02310423d04c69a45a59d",
+        "size": 5157
+      },
+      {
+        "name": "profiles.css",
+        "sha256": "4f0e532d2b982c81d5c3b2072eb8ed50cec34b50cfe16ad9517d303a3c998b74",
+        "size": 6787
+      },
+      {
+        "name": "search-settings.css",
+        "sha256": "2cdea7a3411cd5ff754335583be74cf1202dd09866cbddd0b6d9e375dd6c90cd",
+        "size": 5846
+      },
+      {
+        "name": "styles.css",
+        "sha256": "7d8cdcfe68834544dbb8843767c060afa48ee06339cac0b883d640b2e5764c0c",
+        "size": 44360
+      },
+      {
+        "name": "worker.js",
+        "sha256": "b910753bcb27c50c045733392ffc9f6be5ed542aa7a3d0a2713b9391b9a15acc",
+        "size": 1620773
+      }
+    ],
+    "notes": "- Ana sayfada duyurular: yenilikler, öneriler ve kampanyalar; istemediğin kartı kapatabilirsin\n- Yeni sürüm çıkınca haber verir\n- Gizlilik: kimliğine bağlanmayan anonim kullanım sayıları; reklam ağı ve üçüncü taraf analitik yok\n- Hata düzeltmeleri"
+  },
+  "web3": {
+    "version": "0.4.0",
+    "build": 829,
+    "files": [
+      {
+        "name": "app.js",
+        "sha256": "c17c577ed7f974abc361c46ee2cbd2202ca5937d902c4a4f2040864ab33db600",
+        "size": 1011770
+      },
+      {
+        "name": "browse.css",
+        "sha256": "c0b7af70e12923963bcfbeef85e4c4c492344f03cc9fa3a3c8ca2ab68c82d0e7",
+        "size": 2596
+      },
+      {
+        "name": "detail.css",
+        "sha256": "e802840ccd488f0e13d6b9cf2c831c4b2482f7954af5f020996359ac60276bef",
+        "size": 3833
+      },
+      {
+        "name": "guide.css",
+        "sha256": "44c4acd537cf38d61b177cd47994558bcfcd4e827833237cdbf746bab3841026",
+        "size": 9691
+      },
+      {
+        "name": "player.css",
+        "sha256": "4c27273807076d61240ee5b6655d4c7f6e75c8baef67dd4f88b8c6d746aa465a",
+        "size": 4251
+      },
+      {
+        "name": "profiles.css",
+        "sha256": "af836304634ea723071e816ebeea1358dc530d9a3a9f1f2054d22f982c74b7c1",
+        "size": 6090
+      },
+      {
+        "name": "search-settings.css",
+        "sha256": "c406530f2f5a553a19b35321d372b2452d1c8371410c20762a3efeebd88c6976",
+        "size": 4825
+      },
+      {
+        "name": "styles.css",
+        "sha256": "0d616fa14a1284b0b939b03aa602b2199e19497622fdbdf1beb5fd4c3ccdce1a",
+        "size": 35865
+      },
+      {
+        "name": "worker.js",
+        "sha256": "8cf0c3e510d6fb756c48ace8c5b0588fbe720bec81cd56c88352b02101157490",
+        "size": 568032
+      }
+    ],
+    "notes": "- Ana sayfada duyurular: yenilikler, öneriler ve kampanyalar; istemediğin kartı kapatabilirsin\n- Yeni sürüm çıkınca haber verir\n- Gizlilik: kimliğine bağlanmayan anonim kullanım sayıları; reklam ağı ve üçüncü taraf analitik yok\n- Hata düzeltmeleri"
+  },
+  "webos3": {
+    "version": "0.4.0",
+    "url": "https://raw.githubusercontent.com/aidreamfactory/noktelo-releases/main/webos/noktelo-webos3.ipk",
+    "sha256": "e5be0c8354b36e991fdad66a2d9437632ee19c2960ffa29e0faaf9a54d903d9e",
+    "size": 911652
+  },
+  "webos": {
+    "version": "0.4.0",
+    "url": "https://raw.githubusercontent.com/aidreamfactory/noktelo-releases/main/webos/noktelo.ipk",
+    "sha256": "feea77a192a270225f34c08c2d9815a4338fc36c6696c9730c0e8c500b835990",
+    "size": 692678
+  },
+  "publishedAt": "2026-12-04T17:23:59.069Z"
+}

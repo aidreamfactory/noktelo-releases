@@ -1,0 +1,71 @@
+/* Live TV / Films / Series tabs (PARITY C, D). Shared tokens and .cat-item / .channel-card / .poster live in styles.css. */
+.browse-body, .live-body, .browse-empty, .live-empty { position: absolute; left: 0; top: 0; right: 0; bottom: 0; }
+
+.cat-column { position: absolute; }
+
+.cat-column > .track { width: 220px; }
+/* Room for the focus scale (1.06 / 1.09) so the first row and column are never clipped. */
+.live-grid > .track, .browse-grid > .track { left: 6px; top: 8px; }
+
+[dir="rtl"] .live-grid > .track, [dir="rtl"] .browse-grid > .track { left: auto; right: 6px; }
+
+.browse-grid-state { position: absolute; }
+
+.browse-grid-state > .message { padding-top: 0; }
+
+.browse .heading .h-caption { min-height: 16px; }
+
+.browse .heading .sorts { margin-bottom: 2px; }
+
+/* İzleme listem (savedTab.ts): rows of posters, the panel of one title. */
+.saved-tab { position: absolute; left: 0; top: 0; width: 960px; height: 468px; overflow: hidden; }
+
+[dir="rtl"] .saved-tab { left: auto; right: 0; }
+
+.saved-tab .sv-track { position: absolute; left: 0; top: 0; width: 960px; will-change: transform; }
+
+[dir="rtl"] .saved-tab .sv-track { left: auto; right: 0; }
+
+html:not(.tier-low) .saved-tab .sv-track { transition: transform 200ms ease-out; }
+
+.saved-tab .sv-page { padding: 8px 0 60px; }
+
+.saved-tab .sv-row { position: relative; margin-top: 10px; }
+
+.saved-tab .sv-label { font-size: 16px; font-weight: 600; color: var(--muted); margin-left: 48px; }
+
+[dir="rtl"] .saved-tab .sv-label { margin-left: 0; margin-right: 48px; }
+
+.saved-tab .sv-count { font-size: 13px; font-weight: 400; color: var(--dim); margin-left: 8px; }
+
+[dir="rtl"] .saved-tab .sv-count { margin-left: 0; margin-right: 8px; }
+
+.saved-tab .sv-list { height: 250px; width: 960px; }
+
+.saved-tab .sv-list > .track { top: 12px; }
+
+.saved-tab .sv-meta { font-size: 11px; color: var(--dim); margin-top: 2px; }
+
+.saved-tab .sv-state { position: absolute; left: 0; top: 0; right: 0; bottom: 0; pointer-events: none; }
+
+.saved-panel { background: rgba(11, 14, 20, 0.96); }
+
+.saved-panel .sv-panel { position: absolute; left: 96px; right: 96px; top: 0; bottom: 0; display: flex; align-items: center; }
+
+.saved-panel .sv-poster { width: 190px; height: 285px; border-radius: 12px; overflow: hidden; flex: none; margin-right: 36px; }
+
+[dir="rtl"] .saved-panel .sv-poster { margin-right: 0; margin-left: 36px; }
+
+.saved-panel .sv-info { flex: 1; min-width: 0; }
+
+.saved-panel .sv-name { font-size: 30px; font-weight: 600; line-height: 1.2; }
+
+.saved-panel .sv-facts { font-size: 14px; color: var(--muted); margin-top: 8px; }
+
+.saved-panel .sv-overview { font-size: 15px; line-height: 1.45; color: var(--muted); margin-top: 12px; }
+
+.saved-panel .sv-buttons { margin-top: 22px; display: flex; align-items: center; }
+
+.saved-panel .sv-buttons .btn { margin-right: 12px; flex: none; }
+
+[dir="rtl"] .saved-panel .sv-buttons .btn { margin-right: 0; margin-left: 12px; }

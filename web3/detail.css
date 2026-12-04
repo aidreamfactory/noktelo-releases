@@ -1,0 +1,55 @@
+:root{--ink:#0B0E14;--ink-raised:#141924;--ink-high:#1D2431;--line:#2A3242;--amber:#FFB224;--amber-deep:#E09200;--light:#F2F4F8;--muted:#AAB4C3;--dim:#6F7A8C;--scrim:rgba(9, 12, 18, 0.9);--danger:#FF6B5A;--good:#4CD597;--focus-ms:160ms}
+/* Detail screen (DetailScreen.kt). Sizes in dp, see styles.css header. */
+.detail-screen .d-track { position: absolute; left: 0; top: 0; width: 960px; will-change: transform; }
+html:not(.tier-low) .detail-screen .d-track { transition: transform 200ms ease-out; }
+.detail-screen .detail-page { position: static; padding-bottom: 200px; }
+.detail-screen .detail-hero { position: relative; left: auto; top: auto; right: auto; }
+.detail-screen .d-loading { display: flex; align-items: center; }
+.detail-screen .d-loading .dots { margin-right: 12px; }
+.detail-screen .d-overview.danger { color: #FF6B5A; }
+.detail-screen .d-director { margin-top: 4px; }
+.detail-screen .d-resume { margin-top: 14px; }
+.detail-screen .detail-buttons { margin-top: 22px; }
+.detail-screen .d-rating-caption { margin-left: 4px; }
+.detail-screen .d-rating-caption:empty { display: none; }
+.detail-screen .d-block { position: relative; padding-top: 18px; }
+.detail-screen .d-empty { display: flex; align-items: center; padding-left: 48px; height: 40px; }
+.detail-screen .d-empty .dots { margin-right: 12px; }
+.detail-screen .d-chips { height: 48px; width: 960px; }
+.detail-screen .d-chips > .track { top: 4px; }
+.detail-screen .d-chip { width: 96px; padding: 0; }
+.detail-screen .d-episodes { height: 212px; width: 960px; margin-top: 6px; }
+.detail-screen .d-episodes > .track { top: 16px; }
+.detail-screen .d-episodes .episode-card .e-name { color: #AAB4C3; margin-top: 10px; }
+.detail-screen .d-episodes .episode-card.focused .e-name { color: #F2F4F8; }
+.detail-screen .d-similar .detail-section-title { margin: 0 0 0; }
+.detail-screen .d-similar-row { height: 222px; width: 960px; }
+.detail-screen .d-similar-row > .track { top: 14px; }
+
+/* Cast row (round photos) and the actor's page (PersonScreen.kt) */
+.detail-screen .d-cast .detail-section-title { margin: 0; }
+.detail-screen .d-cast-row { height: 190px; width: 960px; }
+.detail-screen .d-cast-row > .track { top: 14px; }
+.person { width: 112px; text-align: center; }
+.person .p-photo { width: 96px; height: 96px; border-radius: 48px; margin: 0 auto; overflow: hidden; }
+.person .p-photo img { border-radius: 48px; }
+.person .p-name { margin-top: 10px; font-size: 14px; font-weight: 600; color: #AAB4C3; line-height: 17px; }
+.person .p-char { font-size: 12px; color: #6F7A8C; }
+.vlist .focused .person .p-photo, .person.focused .p-photo { box-shadow: 0 0 0 3px #FFB224; transform: scale(1.06); }
+.person.focused .p-name { color: #F2F4F8; }
+.person-screen .pe-head { position: absolute; left: 48px; top: 28px; right: 48px; display: flex; align-items: center; }
+.person-screen .pe-photo { width: 64px; height: 64px; border-radius: 32px; overflow: hidden; flex: none; margin-right: 16px; }
+.person-screen .pe-name { font-size: 22px; font-weight: 600; }
+.person-screen .pe-summary { font-size: 13px; color: #AAB4C3; margin-top: 2px; }
+.person-screen .pe-body { position: absolute; left: 0; top: 110px; right: 0; bottom: 0; overflow: hidden; }
+.person-screen .pe-label { font-size: 16px; font-weight: 600; color: #AAB4C3; margin: 18px 0 0 48px; }
+.person-screen .pe-none { font-size: 15px; color: #AAB4C3; margin: 10px 0 0 48px; }
+.person-screen .pe-loading { display: flex; justify-content: center; margin-top: 48px; }
+.person-screen .pe-row { height: 240px; width: 960px; }
+.person-screen .pe-row > .track { top: 14px; }
+.person-screen .pe-char { font-size: 12px; color: #6F7A8C; margin-top: 2px; }
+.person-screen .btn { margin: 28px 0 0 48px; }
+
+.d-picks { display: flex; margin-top: 10px; }
+.d-picks.hidden { display: none; }
+.d-picks > .btn { margin-right: 10px; }
