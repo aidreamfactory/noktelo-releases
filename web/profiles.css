@@ -1,0 +1,76 @@
+/* Viewer profiles: "Kim izliyor?", management, edit form, PIN pad, top-bar switcher (src/ui/screens/profiles.ts, pinPad.ts). */
+.avatar { position: relative; display: flex; align-items: center; justify-content: center; flex: none; color: #fff; overflow: visible; box-sizing: border-box; }
+.avatar .icon { color: rgba(255, 255, 255, 0.95); }
+.av-letter { font-weight: 700; color: #fff; line-height: 1; }
+
+.pf-screen { background: radial-gradient(ellipse at 50% 30%, #182031 0%, var(--ink) 70%); }
+.pf-body { position: absolute; left: 0; top: 0; width: 960px; height: 540px; display: flex; align-items: center; justify-content: center; }
+.pf-page { display: flex; flex-direction: column; align-items: center; }
+.pf-title { font-size: 34px; font-weight: 700; margin-bottom: 30px; }
+.pf-hint { font-size: 14px; color: var(--muted); margin: -20px 0 22px; }
+.pf-row { display: flex; justify-content: center; }
+.pf-tile { display: flex; flex-direction: column; align-items: center; margin: 0 10px; padding: 8px; border-radius: 16px; }
+.pf-tile .pf-art { transition: transform var(--focus-ms) ease-out, box-shadow var(--focus-ms); }
+.pf-tile.focused .pf-art { transform: scale(1.08); box-shadow: 0 0 0 4px var(--light), 0 0 0 8px var(--amber); }
+.pf-tile .pf-name { margin-top: 12px; max-width: 130px; font-size: 16px; color: var(--muted); text-align: center; }
+.pf-tile.focused .pf-name { color: var(--light); font-weight: 700; }
+.pf-badges { height: 22px; margin-top: 4px; }
+.pf-add { background: rgba(242, 244, 248, 0.08); box-shadow: inset 0 0 0 2px var(--line); color: var(--muted); }
+.pf-add .icon { color: var(--muted); }
+.pf-lock { position: absolute; right: -6px; bottom: -6px; width: 26px; height: 26px; border-radius: 13px; background: var(--ink); box-shadow: 0 0 0 2px var(--line); display: flex; align-items: center; justify-content: center; }
+.pf-lock .icon { color: var(--amber); }
+.pf-edit { position: absolute; left: 0; top: 0; right: 0; bottom: 0; border-radius: inherit; background: rgba(9, 12, 18, 0.45); display: flex; align-items: center; justify-content: center; }
+.pf-actions { display: flex; justify-content: center; margin-top: 26px; }
+.pf-actions > .btn + .btn { margin-left: 14px; }
+
+.pf-setting { display: flex; align-items: center; width: 720px; margin-top: 16px; padding: 12px 16px; border-radius: 14px; background: var(--ink-raised); box-sizing: border-box; }
+.pf-setting > .btn { margin-left: 10px; }
+.pf-s-text { flex: 1; min-width: 0; }
+.pf-s-label { font-size: 16px; font-weight: 600; }
+.pf-s-hint { font-size: 12px; color: var(--dim); margin-top: 3px; }
+
+.pf-edit-body { align-items: flex-start; padding-top: 24px; box-sizing: border-box; }
+.pf-form { display: flex; flex-direction: column; width: 820px; }
+.pf-f-head { display: flex; align-items: center; margin-bottom: 14px; }
+.pf-f-title { font-size: 22px; font-weight: 700; margin: 0 20px 0 16px; white-space: nowrap; }
+.pf-name-field { flex: 1; }
+.pf-f-row { display: flex; align-items: center; min-height: 48px; margin-top: 6px; }
+.pf-f-row > .btn { margin-right: 10px; }
+.pf-f-label { width: 170px; flex: none; font-size: 14px; color: var(--muted); }
+.pf-f-hint { flex: 1; min-width: 0; font-size: 12px; color: var(--dim); margin-left: 6px; }
+.pf-swatch { width: 30px; height: 30px; border-radius: 15px; margin-right: 12px; flex: none; transition: transform var(--focus-ms) ease-out; }
+.pf-swatch.selected { box-shadow: 0 0 0 3px var(--light); }
+.pf-swatch.focused { transform: scale(1.2); box-shadow: 0 0 0 3px var(--amber); }
+.pf-icon-choice { padding: 3px; margin-right: 8px; border-radius: 12px; flex: none; }
+.pf-icon-choice.selected { box-shadow: 0 0 0 2px var(--light); }
+.pf-icon-choice.focused { box-shadow: 0 0 0 3px var(--amber); transform: scale(1.1); }
+.pf-f-actions { justify-content: flex-start; margin-top: 18px; }
+
+/* Top-bar switcher */
+.tab.pf-switch { padding: 0 4px; margin: 0 14px 0 auto; }
+.pf-switch + .clock { margin-left: 0; }
+.topbar .tab { white-space: nowrap; }
+.tab.pf-switch .avatar { box-shadow: 0 0 0 2px transparent; transition: box-shadow var(--focus-ms); }
+.tab.pf-switch.focused { background: transparent; }
+.tab.pf-switch.focused .avatar { box-shadow: 0 0 0 2px var(--light), 0 0 0 4px var(--amber); }
+.st-faces { display: flex; }
+.st-faces > .avatar { margin-right: 6px; }
+
+/* PIN pad */
+.pin-screen { background: radial-gradient(ellipse at 50% 30%, #182031 0%, var(--ink) 70%); }
+.pin-column { position: absolute; left: 0; right: 0; top: 34px; display: flex; flex-direction: column; align-items: center; }
+.pin-title { font-size: 24px; font-weight: 700; margin-top: 8px; }
+.pin-sub { font-size: 14px; color: var(--muted); margin-top: 4px; }
+.pin-dots { display: flex; margin: 18px 0 6px; }
+.pin-dots > i { width: 18px; height: 18px; border-radius: 9px; margin: 0 10px; box-shadow: inset 0 0 0 2px var(--muted); }
+.pin-dots > i.on { background: var(--amber); box-shadow: none; }
+.pin-dots.shake { animation: pinShake 300ms; }
+@keyframes pinShake { 0%, 100% { transform: translateX(0); } 25% { transform: translateX(-8px); } 75% { transform: translateX(8px); } }
+.pin-message { height: 22px; font-size: 14px; color: var(--muted); }
+.pin-message.danger { color: var(--danger); }
+.pin-pad { width: 252px; margin-top: 8px; }
+.pin-pad::after { content: ''; display: block; clear: both; }
+.pin-key { float: left; width: 72px; height: 56px; margin: 6px 6px; border-radius: 14px; background: rgba(242, 244, 248, 0.10); display: flex; align-items: center; justify-content: center; font-size: 24px; font-weight: 600; transition: transform var(--focus-ms) ease-out; }
+.pin-key.blank { background: transparent; }
+.pin-key.focused { background: var(--amber); color: var(--ink); transform: scale(1.08); }
+.pin-forgot { position: absolute; left: 120px; right: 120px; bottom: 16px; font-size: 12px; line-height: 17px; color: var(--dim); text-align: center; }

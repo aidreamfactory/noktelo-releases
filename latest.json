@@ -1,0 +1,135 @@
+{
+  "phone": {
+    "versionCode": 122,
+    "versionName": "1.0.20",
+    "url": "https://raw.githubusercontent.com/aidreamfactory/noktelo-releases/main/android/noktelo-phone-122.apk",
+    "sha256": "b3388f3e199837597c8174a25112b1f3295f61ab1030587f4780c7212e39bb54",
+    "size": 29171556,
+    "notes": "Telefon 1.0.20: kategorileri gizleme ve sıralama (seçimler tüm cihazlarda aynı); kanal gizleme, açılmayan kanalda yedek yayına geçiş; Canlı TV'de Spor, Radyo ve Maçlar; dosyadan ya da panodan liste ekleme; TV ile telefon arasında izleme geçişi; oynatma ayarları (kod çözücü, tampon, harici oynatıcı); yeni tablet görünümü"
+  },
+  "tv": {
+    "versionCode": 57,
+    "versionName": "1.0.22",
+    "url": "https://raw.githubusercontent.com/aidreamfactory/noktelo-releases/main/android/noktelo-tv-57.apk",
+    "sha256": "fac89806e51b534bc024f471566ad765e9c2d30a82b4ef96bce1e0c5271749cc",
+    "size": 21726597,
+    "notes": "- Canlı kanallar boş görünüyorsa eski kanallar korunur ve nedeni ekranda yazar\n- Bazı M3U/Xtream sunucularında film ve dizilerin \"HTTP 405\" hatasıyla açılmaması düzeltildi\n- Xtream bağlantısında zaman aşımı uzatıldı, büyük listeler daha sağlam iniyor"
+  },
+  "web": {
+    "version": "0.4.0",
+    "build": 985,
+    "files": [
+      {
+        "name": "app.js",
+        "sha256": "deb6f1ab5cbdfcd61e3260f5bf4f984fbb5dc683c5e1bde9231d8aae4f4215f4",
+        "size": 790920
+      },
+      {
+        "name": "browse.css",
+        "sha256": "ac771d7019c83632579b186ca85cffa34ff799cc554e2e983a4db703b985e7a8",
+        "size": 2380
+      },
+      {
+        "name": "detail.css",
+        "sha256": "43fa516b144afc04015e61f4184d654281a55747ffb6806dc4b7fff86864a659",
+        "size": 3648
+      },
+      {
+        "name": "guide.css",
+        "sha256": "11f2000d387d61975336d85b964baa1b80fcc135d5fcc8f5fd415bec8cda9e89",
+        "size": 9640
+      },
+      {
+        "name": "player.css",
+        "sha256": "807029a44b7e6f0ffe85fb59f4c3f3a571dfb2762c97236e57787f9679f81911",
+        "size": 4040
+      },
+      {
+        "name": "profiles.css",
+        "sha256": "ee723ddb87a1726609926796e65282fa2dacb733a5c90de3c0f710ceddd1029f",
+        "size": 5869
+      },
+      {
+        "name": "search-settings.css",
+        "sha256": "749b6a6b710bfeb35f06aac93d5d7c789b5456298bfd5ad53b32c12cc72ea6bb",
+        "size": 4664
+      },
+      {
+        "name": "styles.css",
+        "sha256": "115ff11c5ac7b45e60b5a0851af242451e9acb570824d0edd9bc7578cd09750e",
+        "size": 35321
+      },
+      {
+        "name": "worker.js",
+        "sha256": "f6da3b6c4bdfb8faab172bc51181735907eb0ae5e77608496e749d5d113d7bcd",
+        "size": 333566
+      }
+    ],
+    "notes": "Telefon 1.0.18, TV 1.0.17: Play'den kurulan uygulamanın bazı cihazlarda kendini 'değiştirilmiş kopya' sayması düzeltildi; mobil veri uyarısı uyarının içinden ve Ayarlar'dan kapatılabiliyor; altyazı ve sayfa videosu düzeltmeleri"
+  },
+  "web3": {
+    "version": "0.4.0",
+    "build": 985,
+    "files": [
+      {
+        "name": "app.js",
+        "sha256": "3aa55446cc64ec9f71bc7696b1389ae0b520e5f27f66d3a978eed5fbcb9de365",
+        "size": 1011581
+      },
+      {
+        "name": "browse.css",
+        "sha256": "c0b7af70e12923963bcfbeef85e4c4c492344f03cc9fa3a3c8ca2ab68c82d0e7",
+        "size": 2596
+      },
+      {
+        "name": "detail.css",
+        "sha256": "e802840ccd488f0e13d6b9cf2c831c4b2482f7954af5f020996359ac60276bef",
+        "size": 3833
+      },
+      {
+        "name": "guide.css",
+        "sha256": "44c4acd537cf38d61b177cd47994558bcfcd4e827833237cdbf746bab3841026",
+        "size": 9691
+      },
+      {
+        "name": "player.css",
+        "sha256": "4c27273807076d61240ee5b6655d4c7f6e75c8baef67dd4f88b8c6d746aa465a",
+        "size": 4251
+      },
+      {
+        "name": "profiles.css",
+        "sha256": "af836304634ea723071e816ebeea1358dc530d9a3a9f1f2054d22f982c74b7c1",
+        "size": 6090
+      },
+      {
+        "name": "search-settings.css",
+        "sha256": "c406530f2f5a553a19b35321d372b2452d1c8371410c20762a3efeebd88c6976",
+        "size": 4825
+      },
+      {
+        "name": "styles.css",
+        "sha256": "0d616fa14a1284b0b939b03aa602b2199e19497622fdbdf1beb5fd4c3ccdce1a",
+        "size": 35865
+      },
+      {
+        "name": "worker.js",
+        "sha256": "60ba5f43d5cc0783433c2088a39a3a4a9bc557ba24685f16900759203d9b3d4f",
+        "size": 567846
+      }
+    ],
+    "notes": "Telefon 1.0.18, TV 1.0.17: Play'den kurulan uygulamanın bazı cihazlarda kendini 'değiştirilmiş kopya' sayması düzeltildi; mobil veri uyarısı uyarının içinden ve Ayarlar'dan kapatılabiliyor; altyazı ve sayfa videosu düzeltmeleri"
+  },
+  "webos3": {
+    "version": "0.4.0",
+    "url": "https://raw.githubusercontent.com/aidreamfactory/noktelo-releases/main/webos/noktelo-webos3.ipk",
+    "sha256": "b6f036d33b8db846bf0d699a60dc76b0c7514135bbf875abe7418b9cda56cd2a",
+    "size": 911766
+  },
+  "webos": {
+    "version": "0.4.0",
+    "url": "https://raw.githubusercontent.com/aidreamfactory/noktelo-releases/main/webos/noktelo.ipk",
+    "sha256": "cbd3be687fcc42631f11a46d0762bddb97e85ee6af911fbb34a100cae3803dc6",
+    "size": 696360
+  },
+  "publishedAt": "2026-12-11T16:30:58Z"
+}
