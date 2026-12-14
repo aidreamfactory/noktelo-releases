@@ -1,0 +1,159 @@
+{
+  "phone": {
+    "versionCode": 131,
+    "versionName": "1.0.29",
+    "url": "https://raw.githubusercontent.com/aidreamfactory/noktelo-releases/main/android/noktelo-phone-131.apk",
+    "sha256": "eecb40ac9381cf30a0760fc0f5d88e50c108672249db5ca9b8dd3b7bda2a8de0",
+    "size": 29039385,
+    "notes": "- Eklentiler hesapla eşitleniyor: telefonda eklenen, silinen ya da açılıp kapatılan eklenti aynı hesapla girilmiş Android TV'lere de gelir (GitHub sürümü)\n- Telefonla TV girişi iyileştirildi\n- Listesi olmayan TV'ye telefondan video gönderme"
+  },
+  "tv": {
+    "versionCode": 59,
+    "versionName": "1.0.24",
+    "url": "https://raw.githubusercontent.com/aidreamfactory/noktelo-releases/main/android/noktelo-tv-59.apk",
+    "sha256": "a1e231595f5800951d5633ee6d0f3825b421e4f9827b4c8eab807b20089c56e6",
+    "size": 21735209,
+    "notes": "- Eklentiler hesapla eşitleniyor: telefonda eklenen, silinen ya da açılıp kapatılan eklenti aynı hesapla girilmiş Android TV'lere de gelir (GitHub sürümü)\n- Telefonla TV girişi iyileştirildi\n- Listesi olmayan TV'ye telefondan video gönderme"
+  },
+  "huawei-phone": {
+    "versionCode": 131,
+    "versionName": "1.0.29",
+    "url": "https://raw.githubusercontent.com/aidreamfactory/noktelo-releases/main/android/noktelo-huawei-phone-131.apk",
+    "sha256": "c7e15d8b4769e4f9df1ee0b92752e838498c444a52374a4908de121fe23cd1e5",
+    "size": 29457004,
+    "notes": "- Eklentiler hesapla eşitleniyor: telefonda eklenen, silinen ya da açılıp kapatılan eklenti aynı hesapla girilmiş Android TV'lere de gelir (GitHub sürümü)\n- Telefonla TV girişi iyileştirildi\n- Listesi olmayan TV'ye telefondan video gönderme"
+  },
+  "amazon-phone": {
+    "versionCode": 131,
+    "versionName": "1.0.29",
+    "url": "https://raw.githubusercontent.com/aidreamfactory/noktelo-releases/main/android/noktelo-amazon-phone-131.apk",
+    "sha256": "f3626cfd8518f03d8ef2b828e54c633a7003a789f4aabba7a961ecf7f75ee165",
+    "size": 29043533,
+    "notes": "- Eklentiler hesapla eşitleniyor: telefonda eklenen, silinen ya da açılıp kapatılan eklenti aynı hesapla girilmiş Android TV'lere de gelir (GitHub sürümü)\n- Telefonla TV girişi iyileştirildi\n- Listesi olmayan TV'ye telefondan video gönderme"
+  },
+  "fire-tv": {
+    "versionCode": 59,
+    "versionName": "1.0.24",
+    "url": "https://raw.githubusercontent.com/aidreamfactory/noktelo-releases/main/android/noktelo-fire-tv-59.apk",
+    "sha256": "a73dfb30895d2ad9a0a2118dc126904e9c72773736110b8d42f8a024f634f4ff",
+    "size": 21733781,
+    "notes": "- Eklentiler hesapla eşitleniyor: telefonda eklenen, silinen ya da açılıp kapatılan eklenti aynı hesapla girilmiş Android TV'lere de gelir (GitHub sürümü)\n- Telefonla TV girişi iyileştirildi\n- Listesi olmayan TV'ye telefondan video gönderme"
+  },
+  "web": {
+    "version": "0.4.0",
+    "build": 985,
+    "files": [
+      {
+        "name": "app.js",
+        "sha256": "deb6f1ab5cbdfcd61e3260f5bf4f984fbb5dc683c5e1bde9231d8aae4f4215f4",
+        "size": 790920
+      },
+      {
+        "name": "browse.css",
+        "sha256": "ac771d7019c83632579b186ca85cffa34ff799cc554e2e983a4db703b985e7a8",
+        "size": 2380
+      },
+      {
+        "name": "detail.css",
+        "sha256": "43fa516b144afc04015e61f4184d654281a55747ffb6806dc4b7fff86864a659",
+        "size": 3648
+      },
+      {
+        "name": "guide.css",
+        "sha256": "11f2000d387d61975336d85b964baa1b80fcc135d5fcc8f5fd415bec8cda9e89",
+        "size": 9640
+      },
+      {
+        "name": "player.css",
+        "sha256": "807029a44b7e6f0ffe85fb59f4c3f3a571dfb2762c97236e57787f9679f81911",
+        "size": 4040
+      },
+      {
+        "name": "profiles.css",
+        "sha256": "ee723ddb87a1726609926796e65282fa2dacb733a5c90de3c0f710ceddd1029f",
+        "size": 5869
+      },
+      {
+        "name": "search-settings.css",
+        "sha256": "749b6a6b710bfeb35f06aac93d5d7c789b5456298bfd5ad53b32c12cc72ea6bb",
+        "size": 4664
+      },
+      {
+        "name": "styles.css",
+        "sha256": "115ff11c5ac7b45e60b5a0851af242451e9acb570824d0edd9bc7578cd09750e",
+        "size": 35321
+      },
+      {
+        "name": "worker.js",
+        "sha256": "f6da3b6c4bdfb8faab172bc51181735907eb0ae5e77608496e749d5d113d7bcd",
+        "size": 333566
+      }
+    ],
+    "notes": "Telefon 1.0.18, TV 1.0.17: Play'den kurulan uygulamanın bazı cihazlarda kendini 'değiştirilmiş kopya' sayması düzeltildi; mobil veri uyarısı uyarının içinden ve Ayarlar'dan kapatılabiliyor; altyazı ve sayfa videosu düzeltmeleri"
+  },
+  "web3": {
+    "version": "0.4.0",
+    "build": 985,
+    "files": [
+      {
+        "name": "app.js",
+        "sha256": "3aa55446cc64ec9f71bc7696b1389ae0b520e5f27f66d3a978eed5fbcb9de365",
+        "size": 1011581
+      },
+      {
+        "name": "browse.css",
+        "sha256": "c0b7af70e12923963bcfbeef85e4c4c492344f03cc9fa3a3c8ca2ab68c82d0e7",
+        "size": 2596
+      },
+      {
+        "name": "detail.css",
+        "sha256": "e802840ccd488f0e13d6b9cf2c831c4b2482f7954af5f020996359ac60276bef",
+        "size": 3833
+      },
+      {
+        "name": "guide.css",
+        "sha256": "44c4acd537cf38d61b177cd47994558bcfcd4e827833237cdbf746bab3841026",
+        "size": 9691
+      },
+      {
+        "name": "player.css",
+        "sha256": "4c27273807076d61240ee5b6655d4c7f6e75c8baef67dd4f88b8c6d746aa465a",
+        "size": 4251
+      },
+      {
+        "name": "profiles.css",
+        "sha256": "af836304634ea723071e816ebeea1358dc530d9a3a9f1f2054d22f982c74b7c1",
+        "size": 6090
+      },
+      {
+        "name": "search-settings.css",
+        "sha256": "c406530f2f5a553a19b35321d372b2452d1c8371410c20762a3efeebd88c6976",
+        "size": 4825
+      },
+      {
+        "name": "styles.css",
+        "sha256": "0d616fa14a1284b0b939b03aa602b2199e19497622fdbdf1beb5fd4c3ccdce1a",
+        "size": 35865
+      },
+      {
+        "name": "worker.js",
+        "sha256": "60ba5f43d5cc0783433c2088a39a3a4a9bc557ba24685f16900759203d9b3d4f",
+        "size": 567846
+      }
+    ],
+    "notes": "Telefon 1.0.18, TV 1.0.17: Play'den kurulan uygulamanın bazı cihazlarda kendini 'değiştirilmiş kopya' sayması düzeltildi; mobil veri uyarısı uyarının içinden ve Ayarlar'dan kapatılabiliyor; altyazı ve sayfa videosu düzeltmeleri"
+  },
+  "webos3": {
+    "version": "0.4.0",
+    "url": "https://raw.githubusercontent.com/aidreamfactory/noktelo-releases/main/webos/noktelo-webos3.ipk",
+    "sha256": "b6f036d33b8db846bf0d699a60dc76b0c7514135bbf875abe7418b9cda56cd2a",
+    "size": 911766
+  },
+  "webos": {
+    "version": "0.4.0",
+    "url": "https://raw.githubusercontent.com/aidreamfactory/noktelo-releases/main/webos/noktelo.ipk",
+    "sha256": "cbd3be687fcc42631f11a46d0762bddb97e85ee6af911fbb34a100cae3803dc6",
+    "size": 696360
+  },
+  "publishedAt": "2026-12-14T16:16:35.269Z"
+}
