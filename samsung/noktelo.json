@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 2,
+  "providers": [
+    {
+      "id": "noktelo",
+      "category": "iptv",
+      "url": "https://raw.githubusercontent.com/aidreamfactory/noktelo-releases/main/samsung/noktelo-0.4.0.wgt",
+      "prefix": "",
+      "displayName": "Noktelo",
+      "take": 1,
+      "buildInfo": {
+        "name": "Noktelo",
+        "description": "IPTV oynatıcı: kendi Xtream/M3U listenle canlı TV, film ve diziler; Rehber, profiller, telefondan kumanda. Kendini günceller. / IPTV player for your own Xtream/M3U playlist: live TV, movies, series, guide, profiles. Updates itself.",
+        "previewImage": "https://raw.githubusercontent.com/aidreamfactory/noktelo-releases/main/samsung/noktelo-icon.png"
+      }
+    }
+  ]
+}
