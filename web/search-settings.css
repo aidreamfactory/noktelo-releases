@@ -1,0 +1,69 @@
+/* Search tab and Settings tab (fork D). Sizes in dp like styles.css. */
+
+/* ---- Search ---- */
+.search-tab { position: absolute; left: 0; top: 0; right: 0; bottom: 0; }
+.search-left .keyboard { margin-top: 12px; }
+.search-left .sr-smart { width: 388px; margin-top: 6px; }
+.search-right { overflow: hidden; }
+.sr-column { position: absolute; left: 0; top: 0; right: 0; height: 460px; overflow: hidden; }
+.sr-track { position: absolute; left: 0; top: 0; right: 0; will-change: transform; }
+html:not(.tier-low) .sr-track { transition: transform 200ms ease-out; }
+.sr-section { position: absolute; left: 0; right: 0; }
+.sr-head { display: flex; align-items: center; height: 26px; padding-left: 6px; }
+.sr-head .pill { margin-left: 10px; }
+.sr-caption { padding-left: 6px; margin-top: 2px; }
+.sr-message { position: absolute; left: 0; top: 0; right: 48px; bottom: 0; }
+.sr-message .message .m-body { width: 400px; }
+.sr-channel { padding: 8px; }
+.sr-channel .c-name { margin-top: 8px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.sr-channel.focused .c-name { color: var(--light); }
+
+/* ---- Settings ---- */
+.settings-tab { position: absolute; left: 0; top: 0; right: 0; bottom: 0; }
+.st-page { padding-bottom: 80px; }
+.st-page > .s-section:first-child { margin-top: 0; }
+.st-gap { margin-top: 10px; }
+.st-card { display: flex; align-items: center; }
+.st-card > .btn { margin-left: 12px; }
+.st-card > .field { margin-left: 12px; }
+.st-info { flex: 1; min-width: 0; }
+.st-name { display: flex; align-items: center; }
+.st-name .pill { margin-left: 10px; }
+.st-line { margin-top: 4px; font-size: 13px; }
+.st-actions { margin-top: 12px; }
+.st-progress { display: flex; align-items: center; margin-left: 6px; }
+.st-progress .t-body { margin-left: 12px; }
+.st-light { color: var(--light); }
+.st-label { width: 90px; flex: none; }
+.st-grow { flex: 1; min-width: 0; }
+.st-keyrow { margin-top: 10px; align-items: center; }
+.st-keyrow > .btn { margin-left: 2px; }
+.st-status { font-size: 13px; color: var(--dim); margin-top: 8px; line-height: 18px; }
+.st-notice { font-size: 14px; line-height: 20px; margin-top: 8px; }
+.st-epg-url { flex: 1 1 0; min-width: 0; font-size: 15px; color: var(--light); }
+.st-icon-btn .icon { width: 18px; height: 18px; margin-right: 8px; }
+.st-icon-btn.no-label .icon { margin-right: 0; }
+
+/* Samsung's keyboard open ("Sesle ara"): our keyboard and the result rails give way to a list above it.
+   The top bar hides and the content moves up; the (invisible) field moves to the very top so the browser
+   has no reason to scroll the page up when the keyboard shortens the window. */
+html.ime-open .topbar { visibility: hidden; }
+html.ime-open .tab-content { top: 0; }
+.search-tab.ime .search-left > :not(.sr-voice), .search-tab.ime .search-right { visibility: hidden; }
+.search-tab.ime .sr-voice { position: absolute; left: 0; top: 0; width: 388px; opacity: 0; }
+.sr-ime { position: absolute; left: 48px; right: 48px; top: 16px; }
+.sr-ime-q { height: 60px; border-radius: 14px; background: var(--ink-raised); box-shadow: inset 0 0 0 2px var(--amber); display: flex; align-items: center; padding: 0 20px; }
+.sr-ime-q .icon { color: var(--amber); width: 26px; height: 26px; margin-right: 12px; }
+.sr-ime-q .q { font-size: 26px; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.sr-ime-q .q.placeholder-text { color: var(--dim); font-size: 22px; font-weight: 400; }
+.sr-ime-list { display: flex; flex-direction: column; flex-wrap: wrap; align-content: flex-start; margin-top: 12px; overflow: hidden; }
+.sr-ime-row { width: 50%; height: 88px; display: flex; align-items: center; box-sizing: border-box; padding: 4px 18px 4px 0; }
+.sr-ime-thumb { position: relative; width: 54px; height: 80px; border-radius: 8px; overflow: hidden; background: var(--ink-raised); flex: none; display: flex; align-items: center; justify-content: center; font-size: 16px; font-weight: 700; color: var(--muted); box-shadow: 0 4px 10px rgba(0,0,0,0.35); }
+.sr-ime-thumb img { position: absolute; left: 0; top: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; }
+.sr-ime-thumb img.loaded { opacity: 1; }
+.sr-ime-row.channel .sr-ime-thumb { width: 80px; }
+.sr-ime-row.channel .sr-ime-thumb img { object-fit: contain; padding: 6px; box-sizing: border-box; }
+.sr-ime-text { margin-left: 14px; min-width: 0; }
+.sr-ime-name { font-size: 20px; font-weight: 600; color: var(--light); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.sr-ime-meta { font-size: 15px; color: var(--muted); margin-top: 4px; }
+.sr-ime-note { font-size: 15px; color: var(--muted); margin-top: 8px; }
