@@ -1,0 +1,66 @@
+:root{--ink:#0B0E14;--ink-raised:#141924;--ink-high:#1D2431;--line:#2A3242;--amber:#FFB224;--amber-deep:#E09200;--light:#F2F4F8;--muted:#AAB4C3;--dim:#6F7A8C;--scrim:rgba(9, 12, 18, 0.9);--danger:#FF6B5A;--good:#4CD597;--focus-ms:160ms}
+/* Player and full-screen Live (sizes in dp, see styles.css). */
+.player-screen, .live-screen { background: transparent; }
+.player-center { position: absolute; left: 0; top: 0; right: 0; bottom: 0; pointer-events: none; z-index: 2; }
+.player-center .center-dots { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); }
+.player-overlay { position: absolute; left: 0; top: 0; right: 0; bottom: 0; z-index: 6; pointer-events: none; }
+.player-overlay > * { pointer-events: auto; }
+.player-error { background: #0B0E14; }
+.player-pills { flex: none; margin-left: 16px; margin-top: 6px; }
+.controls { z-index: 3; }
+.controls .top .t-headline { font-size: 30px; }
+.seek-times .st-end { text-align: right; min-width: 80px; }
+.seek-times .st-now { min-width: 80px; }
+.subtitle-layer { z-index: 1; }
+.subtitle-layer > span { font-size: 28px; }
+html:not(.tier-low) .subtitle-layer { transition: bottom 180ms; }
+
+/* Side panels */
+.panel { z-index: 5; display: flex; flex-direction: column; }
+.panel .p-viewport { position: relative; flex: 1; overflow: hidden; }
+.panel .p-body { position: absolute; left: 0; right: 0; top: 0; }
+html:not(.tier-low) .panel .p-body { transition: transform 160ms ease-out; }
+.panel .option.info { height: 34px; font-size: 14px; }
+.panel .option.info .o-label { flex: 1; }
+
+/* Episode strip */
+.strip { z-index: 5; }
+.strip .st-head { height: 44px; }
+.strip .strip-list { height: 214px; }
+.strip .episode-card.focused .art { transform: scale(1.06); }
+
+/* Next-episode card and end screen */
+.countdown { z-index: 6; }
+.end-screen { z-index: 6; }
+.end-screen .e-body { margin-top: 22px; min-height: 250px; }
+.end-screen .e-body > .dots { margin-left: 48px; }
+.end-screen .end-list { height: 250px; }
+.end-screen .end-list .track { top: 8px; }
+.end-screen .e-close { padding: 8px 48px 0; }
+
+/* Live OSD and guide */
+.live-screen .osd { z-index: 3; }
+.osd .o-logo-wrap { width: 96px; height: 54px; flex: none; margin-right: 16px; }
+.osd .o-logo-wrap .o-logo { width: 96px; height: 54px; border-radius: 6px; background: #0F131B; }
+.osd .o-info { min-width: 0; }
+.osd .o-info .t-headline { margin-top: 2px; }
+.guide { z-index: 4; }
+.guide .g-header { margin-bottom: 8px; }
+.guide .g-title { max-width: 190px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; text-align: center; }
+.guide .g-list { position: absolute; left: 10px; right: 10px; top: 58px; bottom: 18px; }
+.guide-row .nn.compact .progress { width: 96px; margin: 2px 0 0; height: 2px; }
+.guide-row .nn { font-size: 11px; }
+/* Picture in picture (top left) and the number being typed. */
+.live-pip { position: absolute; left: 12px; top: 12px; width: 240px; height: 135px; box-sizing: border-box; z-index: 5; border-radius: 6px; overflow: hidden; background: #141924; box-shadow: inset 0 0 0 1.5px #2A3242; }
+.live-pip.on { box-shadow: 0 0 0 1.5px #FFB224; }
+.live-pip video { position: absolute; left: 0; top: 0; width: 100%; height: 100%; }
+.live-pip .pip-logo { position: absolute; left: 0; top: 0; right: 0; bottom: 0; padding: 22px; box-sizing: border-box; display: flex; align-items: center; justify-content: center; }
+.live-pip .pip-logo .art { width: 100%; height: 100%; }
+.live-pip .pip-dots { position: absolute; left: 0; right: 0; bottom: 8px; display: flex; justify-content: center; }
+.live-pip .pip-note { position: absolute; left: 50%; bottom: 6px; transform: translateX(-50%); background: rgba(9, 12, 18, 0.9); border-radius: 6px; padding: 2px 6px; font-size: 10px; color: #F2F4F8; white-space: nowrap; }
+.num-pill { position: absolute; top: 20px; right: 24px; z-index: 6; display: flex; align-items: center; background: rgba(9, 12, 18, 0.9); border-radius: 25px; padding: 6px 14px; }
+.num-pill.left { right: auto; left: 12px; top: 12px; }
+.num-pill .np-digits { font-size: 22px; font-weight: 700; color: #FFB224; margin-right: 10px; }
+.num-pill .np-name { font-size: 13px; color: #F2F4F8; white-space: nowrap; }
+.num-pill .np-name.none { color: #AAB4C3; }
+.guide-row .pill { flex: none; }
