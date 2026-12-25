@@ -1,0 +1,171 @@
+{
+  "phone": {
+    "versionCode": 152,
+    "versionName": "1.0.50",
+    "url": "https://raw.githubusercontent.com/aidreamfactory/noktelo-releases/main/android/noktelo-phone-152.apk",
+    "sha256": "5ef81ca16370d2e4c2d5f34839b17f066d784cb2ca543b088a9ed28ae6f5900b",
+    "size": 29900402,
+    "notes": "• Samsung TV'ye bilgisayarsız kurulum: Kumanda › TV'ye nasıl kurulur › Samsung › Bu telefondan kur (2018 ve sonrası modeller)\n• Android TV'de izlerken kilit ekranından duraklatma, 10 saniye ileri ve geri\n• TV'ye yazarken ve rehberde ararken klavye kendiliğinden açılır\n• Aktarma ve kumandada düzeltmeler",
+    "core": {
+      "url": "https://raw.githubusercontent.com/aidreamfactory/noktelo-releases/main/android/noktelo-phone-core-152.apk",
+      "sha256": "f311cb85bf46a1988bda2e34bcf9e9671d20ea6ca45c48cdad18213985905fb2",
+      "size": 172176
+    }
+  },
+  "tv": {
+    "versionCode": 82,
+    "versionName": "1.0.47",
+    "url": "https://raw.githubusercontent.com/aidreamfactory/noktelo-releases/main/android/noktelo-tv-82.apk",
+    "sha256": "5ba4de7d8395ca39c8bfbce3a43250123d4131642bb1ad8e36b88086ed21e88f",
+    "size": 26792969,
+    "notes": "- TV ana ekranı: kolay kurulum Home tuşunu ilk seferde kurar; kurulum sayfası kaymaz ve ekrana sığar\n- TV: uydu/anten kanalları gizlenebilir, Kategorileri düzenle'de görünür\n- TV: 'Ana ekran tuşu çalışmıyor mu?' rehberi\n- Telefon: kumandada TV listesini kaldırmadan önce onay, Listelerim'de Tümünü yenile, ayrıntıda kalan süre, TV'ye rehber adresi ekleme\n- İki uygulamada hata ve hız düzeltmeleri",
+    "key": {
+      "versionCode": 1,
+      "url": "https://raw.githubusercontent.com/aidreamfactory/noktelo-releases/main/android/noktelo-tv-key-1.apk",
+      "sha256": "df03f6ba4a93685fb9c7b909d8ce6fe5817beeb5912947059e3a7c44f4014c86",
+      "size": 42876
+    }
+  },
+  "huawei-phone": {
+    "versionCode": 145,
+    "versionName": "1.0.43",
+    "url": "https://raw.githubusercontent.com/aidreamfactory/noktelo-releases/main/android/noktelo-huawei-phone-145.apk",
+    "sha256": "41c092a4059ae7705b70fbc593ade2957c7d042f0cb2f35ee104a89e06e04806",
+    "size": 30040259,
+    "notes": "- Listelerim'de aboneliğin bitiş tarihi görünür\n- Bazı güvenlik uygulamalarının yanlışlıkla verdiği uyarı giderildi\n- Hata düzeltmeleri ve iyileştirmeler"
+  },
+  "amazon-phone": {
+    "versionCode": 145,
+    "versionName": "1.0.43",
+    "url": "https://raw.githubusercontent.com/aidreamfactory/noktelo-releases/main/android/noktelo-amazon-phone-145.apk",
+    "sha256": "0d77f81fcfa418466f4ef9d36ec53cf0fa8e1c877275f7505b367df3c95b8b3c",
+    "size": 35768801,
+    "notes": "- Listelerim'de aboneliğin bitiş tarihi görünür\n- Bazı güvenlik uygulamalarının yanlışlıkla verdiği uyarı giderildi\n- Hata düzeltmeleri ve iyileştirmeler"
+  },
+  "fire-tv": {
+    "versionCode": 73,
+    "versionName": "1.0.38",
+    "url": "https://raw.githubusercontent.com/aidreamfactory/noktelo-releases/main/android/noktelo-fire-tv-73.apk",
+    "sha256": "b29936de3a372ec36b91147a550ccbe143f7fe6932fdfcb9832490237f8a571c",
+    "size": 24828611,
+    "notes": "- Premium herkese açık: Ayarlar › Premium › Tema kullanılabilir\n- Ortam Işığı yakında\n- Hata düzeltmeleri ve iyileştirmeler"
+  },
+  "web": {
+    "version": "0.4.0",
+    "build": 985,
+    "files": [
+      {
+        "name": "app.js",
+        "sha256": "deb6f1ab5cbdfcd61e3260f5bf4f984fbb5dc683c5e1bde9231d8aae4f4215f4",
+        "size": 790920
+      },
+      {
+        "name": "browse.css",
+        "sha256": "ac771d7019c83632579b186ca85cffa34ff799cc554e2e983a4db703b985e7a8",
+        "size": 2380
+      },
+      {
+        "name": "detail.css",
+        "sha256": "43fa516b144afc04015e61f4184d654281a55747ffb6806dc4b7fff86864a659",
+        "size": 3648
+      },
+      {
+        "name": "guide.css",
+        "sha256": "11f2000d387d61975336d85b964baa1b80fcc135d5fcc8f5fd415bec8cda9e89",
+        "size": 9640
+      },
+      {
+        "name": "player.css",
+        "sha256": "807029a44b7e6f0ffe85fb59f4c3f3a571dfb2762c97236e57787f9679f81911",
+        "size": 4040
+      },
+      {
+        "name": "profiles.css",
+        "sha256": "ee723ddb87a1726609926796e65282fa2dacb733a5c90de3c0f710ceddd1029f",
+        "size": 5869
+      },
+      {
+        "name": "search-settings.css",
+        "sha256": "749b6a6b710bfeb35f06aac93d5d7c789b5456298bfd5ad53b32c12cc72ea6bb",
+        "size": 4664
+      },
+      {
+        "name": "styles.css",
+        "sha256": "115ff11c5ac7b45e60b5a0851af242451e9acb570824d0edd9bc7578cd09750e",
+        "size": 35321
+      },
+      {
+        "name": "worker.js",
+        "sha256": "f6da3b6c4bdfb8faab172bc51181735907eb0ae5e77608496e749d5d113d7bcd",
+        "size": 333566
+      }
+    ],
+    "notes": "Telefon 1.0.18, TV 1.0.17: Play'den kurulan uygulamanın bazı cihazlarda kendini 'değiştirilmiş kopya' sayması düzeltildi; mobil veri uyarısı uyarının içinden ve Ayarlar'dan kapatılabiliyor; altyazı ve sayfa videosu düzeltmeleri"
+  },
+  "web3": {
+    "version": "0.4.0",
+    "build": 985,
+    "files": [
+      {
+        "name": "app.js",
+        "sha256": "3aa55446cc64ec9f71bc7696b1389ae0b520e5f27f66d3a978eed5fbcb9de365",
+        "size": 1011581
+      },
+      {
+        "name": "browse.css",
+        "sha256": "c0b7af70e12923963bcfbeef85e4c4c492344f03cc9fa3a3c8ca2ab68c82d0e7",
+        "size": 2596
+      },
+      {
+        "name": "detail.css",
+        "sha256": "e802840ccd488f0e13d6b9cf2c831c4b2482f7954af5f020996359ac60276bef",
+        "size": 3833
+      },
+      {
+        "name": "guide.css",
+        "sha256": "44c4acd537cf38d61b177cd47994558bcfcd4e827833237cdbf746bab3841026",
+        "size": 9691
+      },
+      {
+        "name": "player.css",
+        "sha256": "4c27273807076d61240ee5b6655d4c7f6e75c8baef67dd4f88b8c6d746aa465a",
+        "size": 4251
+      },
+      {
+        "name": "profiles.css",
+        "sha256": "af836304634ea723071e816ebeea1358dc530d9a3a9f1f2054d22f982c74b7c1",
+        "size": 6090
+      },
+      {
+        "name": "search-settings.css",
+        "sha256": "c406530f2f5a553a19b35321d372b2452d1c8371410c20762a3efeebd88c6976",
+        "size": 4825
+      },
+      {
+        "name": "styles.css",
+        "sha256": "0d616fa14a1284b0b939b03aa602b2199e19497622fdbdf1beb5fd4c3ccdce1a",
+        "size": 35865
+      },
+      {
+        "name": "worker.js",
+        "sha256": "60ba5f43d5cc0783433c2088a39a3a4a9bc557ba24685f16900759203d9b3d4f",
+        "size": 567846
+      }
+    ],
+    "notes": "Telefon 1.0.18, TV 1.0.17: Play'den kurulan uygulamanın bazı cihazlarda kendini 'değiştirilmiş kopya' sayması düzeltildi; mobil veri uyarısı uyarının içinden ve Ayarlar'dan kapatılabiliyor; altyazı ve sayfa videosu düzeltmeleri"
+  },
+  "samsung": {
+    "url": "https://raw.githubusercontent.com/aidreamfactory/noktelo-releases/main/samsung/app-1855.bin",
+    "sha256": "92d8c0102750a8c2daa7186a3eecebd64916fc4efdd103ef285394d9cc29ff07",
+    "size": 1708333
+  },
+  "windows": {
+    "versionCode": 10000,
+    "versionName": "1.0.0",
+    "url": "https://github.com/aidreamfactory/noktelo-releases/releases/download/windows-1.0.0/noktelo-windows-1.0.0.msi",
+    "sha256": "28e3581cdc33dd9746566d95b4561bc4c899c2e1ffeb934cd52ff138298e6ff3",
+    "size": 72405404,
+    "notes": "- İlk Windows sürümü: Xtream, M3U ve MAC portal listeleri; canlı TV ve rehber, film ve diziler, profiller\n- Telefonla QR ile giriş ve bulut eşitlemesi; telefon kumandası ve TV'de oynat\n- Altyazı arama, mini pencere, uygulama içi tarayıcı"
+  },
+  "publishedAt": "2026-12-25T20:52:57.175Z"
+}

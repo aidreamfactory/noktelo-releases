@@ -1,0 +1,33 @@
+:root{--ink:#0B0E14;--ink-raised:#141924;--ink-high:#1D2431;--line:#2A3242;--amber:#FFB224;--amber-deep:#E09200;--light:#F2F4F8;--muted:#AAB4C3;--dim:#6F7A8C;--scrim:rgba(9, 12, 18, 0.9);--danger:#FF6B5A;--good:#4CD597;--focus-ms:160ms}
+/* Live TV / Films / Series tabs (PARITY C, D). Shared tokens and .cat-item / .channel-card / .poster live in styles.css. */
+.browse-body, .live-body, .browse-empty, .live-empty { position: absolute; left: 0; top: 0; right: 0; bottom: 0; }
+.cat-column { position: absolute; }
+.cat-column > .track { width: 220px; }
+/* Room for the focus scale (1.06 / 1.09) so the first row and column are never clipped. */
+.live-grid > .track, .browse-grid > .track { left: 6px; top: 8px; }
+.browse-grid-state { position: absolute; }
+.browse-grid-state > .message { padding-top: 0; }
+.browse .heading .h-caption { min-height: 16px; }
+.browse .heading .sorts { margin-bottom: 2px; }
+
+/* İzleme listem (savedTab.ts): rows of posters, the panel of one title. */
+.saved-tab { position: absolute; left: 0; top: 0; width: 960px; height: 468px; overflow: hidden; }
+.saved-tab .sv-track { position: absolute; left: 0; top: 0; width: 960px; will-change: transform; }
+html:not(.tier-low) .saved-tab .sv-track { transition: transform 200ms ease-out; }
+.saved-tab .sv-page { padding: 8px 0 60px; }
+.saved-tab .sv-row { position: relative; margin-top: 10px; }
+.saved-tab .sv-label { font-size: 16px; font-weight: 600; color: #AAB4C3; margin-left: 48px; }
+.saved-tab .sv-count { font-size: 13px; font-weight: 400; color: #6F7A8C; margin-left: 8px; }
+.saved-tab .sv-list { height: 250px; width: 960px; }
+.saved-tab .sv-list > .track { top: 12px; }
+.saved-tab .sv-meta { font-size: 11px; color: #6F7A8C; margin-top: 2px; }
+.saved-tab .sv-state { position: absolute; left: 0; top: 0; right: 0; bottom: 0; pointer-events: none; }
+.saved-panel { background: rgba(11, 14, 20, 0.96); }
+.saved-panel .sv-panel { position: absolute; left: 96px; right: 96px; top: 0; bottom: 0; display: flex; align-items: center; }
+.saved-panel .sv-poster { width: 190px; height: 285px; border-radius: 12px; overflow: hidden; flex: none; margin-right: 36px; }
+.saved-panel .sv-info { flex: 1; min-width: 0; }
+.saved-panel .sv-name { font-size: 30px; font-weight: 600; line-height: 1.2; }
+.saved-panel .sv-facts { font-size: 14px; color: #AAB4C3; margin-top: 8px; }
+.saved-panel .sv-overview { font-size: 15px; line-height: 1.45; color: #AAB4C3; margin-top: 12px; }
+.saved-panel .sv-buttons { margin-top: 22px; display: flex; align-items: center; }
+.saved-panel .sv-buttons .btn { margin-right: 12px; flex: none; }
